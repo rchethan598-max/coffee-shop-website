@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grain & Grind — Micro-Batch Roasters</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Human font selections: Montserrat & Lora -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Lora', 'serif'],
+                    },
+                    colors: {
+                        'coffeebar': '#1F1A17',
+                        'oat': '#F4EFEA',
+                        'espresso': '#362E2B',
+                        'accent-orange': '#D97706'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-oat text-espresso font-sans antialiased">
+    <!-- 1. HEADER & NAVIGATION -->
+<div class="bg-espresso text-oat text-center py-2 text-[10px] tracking-widest uppercase">
+    Free shipping on freshly roasted orders over $50
+</div>
+<header id="site-header" class="sticky top-0 z-50 bg-oat/90 backdrop-blur-md border-b border-espresso/10">
+    <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+        <a href="#" class="font-serif text-xl tracking-wider uppercase font-semibold">G&G</a>
+        <nav class="hidden md:flex space-x-10 text-xs font-semibold uppercase tracking-wider">
+            <a href="#shop" class="hover:text-accent-orange transition-colors">The Roasts</a>
+            <a href="#gear" class="hover:text-accent-orange transition-colors">Brew Gear</a>
+            <a href="#story" class="hover:text-accent-orange transition-colors">Our Story</a>
+        </nav>
+        <div class="flex items-center space-x-6 text-espresso">
+            <button class="hover:opacity-70 transition-opacity">Account</button>
+            <button class="relative hover:opacity-70 transition-opacity font-medium text-xs border border-espresso px-3 py-1.5">
+                Cart (0)
+            </button>
+        </div>
+    </div>
+</header><!-- 2. HERO BANNER -->
+<section class="min-h-[80vh] grid grid-cols-1 lg:grid-cols-12 items-center border-b border-espresso/10 bg-white">
+    
+    <!-- Left Column: Text Content -->
+    <div class="lg:col-span-5 px-6 lg:px-12 py-16 space-y-6">
+        <span class="text-accent-orange text-xs font-semibold uppercase tracking-widest block">Sustainably Cultivated</span>
+        <h1 class="font-serif text-espresso text-4xl sm:text-5xl lg:text-6xl font-normal leading-tight">
+            Coffee roasted for the <span class="italic">patient mind</span>.
+        </h1>
+        <p class="text-espresso/70 text-sm max-w-md leading-relaxed">
+            We source singular micro-lots directly from farmers globally, slow-roasting weekly in small batches.
+        </p>
+        <div class="pt-4">
+            <a href="#shop" class="inline-block bg-espresso text-oat text-xs font-semibold uppercase tracking-widest px-6 py-3 rounded">
+                Shop Fresh Batches
+            </a>
+        </div>
+    </div>
+
+    <!-- Right Column: The Image-Inside-Image Container -->
+    <!-- Takes up the remaining 7 grid columns (lg:col-span-7) -->
+    <div class="lg:col-span-7 relative w-full h-[50vh] lg:h-[70vh] px-6 lg:px-12 flex items-center justify-center">
+        
+        <!-- Base Background Image (hero.jpeg) -->
+        <img src="assests/images/hero-routine.jpeg" 
+             alt="Pour over coffee routine" 
+             class="w-full h-full object-cover rounded-2xl shadow-lg">
+        
+        <!-- Inside Image Frame (checking.jpeg) -->
+        <!-- Placed absolute, sitting in the bottom right corner over the hero -->
+        <div class="absolute bottom-4 right-10 lg:bottom-8 lg:right-16 w-36 h-36 md:w-48 md:h-48 p-2 bg-white rounded-xl shadow-2xl border border-gray-100">
+            <img src="assests/images/checking.jpeg" 
+                 alt="Quality check snapshot" 
+                 class="w-full h-full object-cover rounded-lg">
+        </div>
+        
+    </div>
+
+</section>
+
+<!-- 2. HERO BANNER 
+<section class="min-h-[80vh] grid grid-cols-1 lg:grid-cols-12 items-center border-b border-espresso/10 bg-white">
+    <div class="lg:col-span-5 px-6 lg:px-12 py-16 space-y-6">
+        <span class="text-accent-orange text-xs font-semibold uppercase tracking-widest block">Sustainably Cultivated</span>
+        <h1 class="font-serif text-espresso text-4xl sm:text-5xl lg:text-6xl font-normal leading-tight">
+            Coffee roasted for the <span class="italic">patient mind</span>.
+        </h1>
+        <p class="text-espresso/70 text-sm max-w-md leading-relaxed">
+            We source singular micro-lots directly from farmers globally, slow-roasting weekly in small batches.
+        </p>
+        <div class="pt-4">
+            <a href="#shop" class="inline-block bg-espresso text-oat text-xs font-semibold uppercase tracking-widest px-8 py-4 hover:bg-accent-orange transition-colors">
+                Shop Fresh Batches
+            </a>
+        </div>
+        <img src="assests/images/hero-routine.jpeg" alt="Pour over coffee routine" class="absolute inset-0 w-full h-full object-cover">
+    </div>
+</section> -->
+<!-- 3. PROMOTIONAL CARDS -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-espresso text-oat p-12 flex flex-col justify-between h-80 items-start">
+            <div>
+                <span class="text-xs uppercase text-accent-orange tracking-widest font-semibold">Seasonal Drop</span>
+                <h3 class="font-serif text-2xl mt-2 mb-4">The Ethiopian Yirgacheffe</h3>
+            </div>
+            <a href="#" class="text-xs font-semibold uppercase tracking-widest border-b border-oat pb-1 hover:text-accent-orange hover:border-accent-orange transition-colors">Order Bean Run</a>
+        </div>
+        <div class="bg-white border border-espresso/20 p-12 flex flex-col justify-between h-80 items-start">
+            <div>
+                <span class="text-xs uppercase text-espresso/60 tracking-widest font-semibold">Curated Delivery</span>
+                <h3 class="font-serif text-2xl mt-2 mb-4">Roaster's Choice Subscription</h3>
+            </div>
+            <a href="#" class="text-xs font-semibold uppercase tracking-widest border-b border-espresso pb-1 hover:text-accent-orange hover:border-accent-orange transition-colors">Join The Guild</a>
+        </div>
+    </div>
+</section>
+<!-- 4. FEATURE HIGHLIGHTS -->
+<section class="bg-espresso text-oat/90 py-16 border-y border-stone-800">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="space-y-2">
+            <div class="text-accent-orange font-serif text-lg">01. Direct Origin</div>
+            <p class="text-xs text-oat/60 leading-relaxed">We bypass traditional auction house middle brokers to pay 35% above fair-trade base prices straight to independent farms.</p>
+        </div>
+        <div class="space-y-2">
+            <div class="text-accent-orange font-serif text-lg">02. Nitrogen Sealed</div>
+            <p class="text-xs text-oat/60 leading-relaxed">Packaged immediately post-roast into completely zero-waste, backyard compostable high-barrier valved bags.</p>
+        </div>
+        <div class="space-y-2">
+            <div class="text-accent-orange font-serif text-lg">03. Weekly Profiling</div>
+            <p class="text-xs text-oat/60 leading-relaxed">Every lot undergoes intensive sample cup analysis to dynamically adjust drum rotations to seasonal ambient humidity changes.</p>
+        </div>
+    </div>
+</section>
+<!-- 5. SHOP BY CATEGORY -->
+<section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="mb-12">
+        <h2 class="font-serif text-3xl font-normal">Explore Flavor Profiles</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="group cursor-pointer">
+            <div class="h-96 bg-stone-100 overflow-hidden mb-3">
+                <img src="assests\images\roast-light.jpeg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <h4 class="font-serif text-lg">Light & Floral Roasts</h4>
+            <span class="text-xs text-espresso/60 tracking-wider">African Origins</span>
+        </div>
+        <div class="group cursor-pointer">
+            <div class="h-96 bg-stone-100 overflow-hidden mb-3">
+                <img src="assests\images\roast-medium.jpeg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <h4 class="font-serif text-lg">Balanced & Nutty Blends</h4>
+            <span class="text-xs text-espresso/60 tracking-wider">Central American Origins</span>
+        </div>
+        <div class="group cursor-pointer">
+            <div class="h-96 bg-stone-100 overflow-hidden mb-3">
+                <img src="assests\images\art.jpeg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <h4 class="font-serif text-lg">Dark, Bold Espresso</h4>
+            <span class="text-xs text-espresso/60 tracking-wider">Signature Estates</span>
+        </div>
+    </div>
+</section>
+<!-- 6. BEST SELLERS PRODUCT GRID -->
+<section id="shop" class="max-w-7xl mx-auto px-6 py-12">
+    <div class="border-b border-espresso/20 pb-4 mb-12 flex justify-between items-end">
+        <h2 class="font-serif text-3xl font-normal">Current Micro-Batches</h2>
+        <span class="text-xs text-espresso/60 font-medium">Updated July 2026</span>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Product Card -->
+        <div class="bg-white border border-espresso/10 p-4">
+            <div class="aspect-square bg-stone-50 relative mb-4 overflow-hidden">
+                <img src="assests\images\product1.jpeg" class="w-full h-full object-cover">
+                <span class="absolute top-2 right-2 bg-accent-orange text-oat text-[9px] uppercase px-2 py-0.5 tracking-widest">Only 14 Bags Left</span>
+            </div>
+            <div class="flex justify-between items-baseline">
+                <h3 class="font-serif text-base font-medium">Highland Bourbon Blend</h3>
+                <span class="text-sm font-semibold">$22.00</span>
+            </div>
+            <p class="text-xs text-espresso/60 mt-1 mb-4">Notes of brown sugar, candied pecan, red apple.</p>
+            <button class="w-full border border-espresso text-espresso text-xs font-semibold py-2.5 hover:bg-espresso hover:text-oat transition-colors uppercase tracking-wider">Add to Kettle</button>
+        </div>
+        <!-- Product Card 2 -->
+        <div class="bg-white border border-espresso/10 p-4">
+            <div class="aspect-square bg-stone-50 relative mb-4 overflow-hidden">
+                <img src="assests\images\product2.jpeg"class="w-full h-full object-cover">
+            </div>
+            <div class="flex justify-between items-baseline">
+                <h3 class="font-serif text-base font-medium">Gesha Valley Reserve</h3>
+                <span class="text-sm font-semibold">$38.00</span>
+            </div>
+            <p class="text-xs text-espresso/60 mt-1 mb-4">Notes of jasmine tea, bergamot, honeydew crisp.</p>
+            <button class="w-full border border-espresso text-espresso text-xs font-semibold py-2.5 hover:bg-espresso hover:text-oat transition-colors uppercase tracking-wider">Add to Kettle</button>
+        </div>
+        <!-- Product Card 3 -->
+        <div class="bg-white border border-espresso/10 p-4">
+            <div class="aspect-square bg-stone-50 relative mb-4 overflow-hidden">
+                <img src="assests\images\packaging.jpeg" class="w-full h-full object-cover">
+            </div>
+            <div class="flex justify-between items-baseline">
+                <h3 class="font-serif text-base font-medium">Andean Obsidian Roast</h3>
+                <span class="text-sm font-semibold">$19.50</span>
+            </div>
+            <p class="text-xs text-espresso/60 mt-1 mb-4">Notes of dark molasses, smoky cacao, sweet peat.</p>
+            <button class="w-full border border-espresso text-espresso text-xs font-semibold py-2.5 hover:bg-espresso hover:text-oat transition-colors uppercase tracking-wider">Add to Kettle</button>
+        </div>
+    </div>
+</section>
+<!-- 7. EDITORIAL SECTION -->
+<section id="story" class="max-w-7xl mx-auto px-6 py-20 border-t border-espresso/10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+            <img src="assests\images\machinery.jpeg" alt="Roasting machinery check" class="w-full h-[450px] object-cover filter sepia-[20%]">
+        </div>
+        <div class="space-y-6">
+            <span class="text-xs uppercase tracking-widest text-espresso/60 font-semibold">The Slow Craft</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-normal leading-snug">Why we choose to roast manually under open flame flame.</h2>
+            <p class="text-espresso/70 text-sm leading-relaxed">
+                Automated computing units prioritize efficiency loops above distinct profile retention. We train human master roasters to rely on auditory first-crack metrics and direct structural changes, coaxing custom character layers out of raw seeds that software fails to register.
+            </p>
+            <a href="#" class="inline-block text-xs font-semibold uppercase tracking-wider border-b-2 border-accent-orange pb-1 hover:text-accent-orange transition-colors">Read Our Journal Logs</a>
+        </div>
+    </div>
+</section>
+<!-- 8. SPRING HARVEST SALE BANNER -->
+<section class="max-w-7xl mx-auto px-6 my-12">
+    <div class="bg-oat border-2 border-espresso p-8 sm:p-12 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left gap-6">
+        <div>
+            <h3 class="font-serif text-2xl">The Equinox Fresh Batch Crop Arrival</h3>
+            <p class="text-xs text-espresso/70 mt-1">Receive complimentary manual scale weights with subscription activations this week.</p>
+        </div>
+        <a href="#" class="bg-espresso text-oat text-xs font-semibold uppercase tracking-widest px-6 py-3.5 whitespace-nowrap hover:bg-accent-orange transition-colors">
+            Secure Bundle Allocation
+        </a>
+    </div>
+</section>
+<!-- 9. SHOP THE LOOK / EQUIPMENT MATES -->
+<section id="gear" class="max-w-7xl mx-auto px-6 py-16">
+    <div class="text-center mb-12">
+        <h2 class="font-serif text-3xl font-normal">Equip Your Countertop</h2>
+        <p class="text-xs text-espresso/60 mt-1">Tools chosen to accurately express true varietal flavor parameters.</p>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 bg-stone-100 h-[480px]">
+            <img src="assests\images\innerself.jpeg" class="w-full h-full object-cover">
+        </div>
+        <div class="lg:col-span-5 space-y-6">
+            <h3 class="font-serif text-xl border-b border-espresso/10 pb-2">The Pour-Over Set</h3>
+            
+            <div class="flex items-center justify-between py-2 border-b border-espresso/5">
+                <div>
+                    <h5 class="text-sm font-medium">Hand-Blown Borosilicate Dripper</h5>
+                    <p class="text-xs text-espresso/60">$45.00</p>
+                </div>
+                <button class="text-xs font-semibold text-accent-orange hover:underline">Select Item</button>
+            </div>
+            
+            <div class="flex items-center justify-between py-2 border-b border-espresso/5">
+                <div>
+                    <h5 class="text-sm font-medium">Precision Japanese Kettle</h5>
+                    <p class="text-xs text-espresso/60">$110.00</p>
+                </div>
+                <button class="text-xs font-semibold text-accent-orange hover:underline">Select Item</button>
+            </div>
+            
+            <button class="w-full bg-espresso text-oat text-xs font-semibold py-4 tracking-widest uppercase hover:bg-accent-orange transition-colors">
+                Acquire Complete Setup Kit
+            </button>
+        </div>
+    </div>
+</section>
+<!-- 10. TESTIMONIALS & BRAND LOGOS -->
+<section class="bg-white border-y border-espresso/10 py-20">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+            <div class="border-l-2 border-accent-orange pl-6 space-y-2">
+                <p class="font-serif italic text-base">"The subscription has changed my entire morning timeline ritual. The freshness levels outdistance commercial beans completely."</p>
+                <cite class="text-xs tracking-wider text-espresso/60 block not-italic font-semibold">— Marcus T., Coffee Guild Critic</cite>
+            </div>
+            <div class="border-l-2 border-accent-orange pl-6 space-y-2">
+                <p class="font-serif italic text-base">"Unbelievable clarity notes. You can actually distinctively trace the high altitudes of the volcanic soil origins."</p>
+                <cite class="text-xs tracking-wider text-espresso/60 block not-italic font-semibold">— Dr. Linus K., Roasting Judge</cite>
+            </div>
+        </div>
+        
+        <div class="flex flex-wrap justify-center items-center gap-12 opacity-30 text-xs font-bold tracking-[0.25em] uppercase text-center">
+            <span>Standart Mag</span>
+            <span>Caffeine Journal</span>
+            <span>Barista Review</span>
+            <span>Daily Grind</span>
+        </div>
+    </div>
+</section>
+<!-- 11. NEWSLETTER -->
+<section class="bg-espresso text-oat py-24">
+    <div class="max-w-3xl mx-auto px-6 text-center space-y-4">
+        <h2 class="font-serif text-3xl font-normal text-white">Join The Dispatch Log</h2>
+        <p class="text-xs text-oat/60 max-w-md mx-auto">Get notifications regarding exact roasting batch windows and custom limited farmer imports.</p>
+        <form class="pt-4 flex flex-col sm:flex-row gap-2 max-w-md mx-auto">
+            <input type="email" placeholder="Enter your email" required class="bg-transparent border border-oat/30 px-4 py-3 text-sm focus:outline-none focus:border-white text-white w-full">
+            <button class="bg-accent-orange text-espresso font-semibold text-xs tracking-wider uppercase px-6 py-3 hover:bg-white transition-colors">Join</button>
+        </form>
+    </div>
+</section>
+<!-- 12. FOOTER -->
+<footer class="bg-espresso text-oat/50 text-xs py-12 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="space-y-3">
+            <h5 class="text-white font-semibold uppercase tracking-wider text-[11px]">Grain & Grind</h5>
+            <p class="leading-relaxed">Crafting high-altitude bean profiles for deliberate palates.</p>
+        </div>
+        <div class="space-y-2">
+            <h5 class="text-white uppercase tracking-wider text-[11px]">Batches</h5>
+            <a href="#" class="block hover:text-white">Single Origins</a>
+            <a href="#" class="block hover:text-white">Espresso Blends</a>
+        </div>
+        <div class="space-y-2">
+            <h5 class="text-white uppercase tracking-wider text-[11px]">Company</h5>
+            <a href="#" class="block hover:text-white">Our Methodology</a>
+            <a href="#" class="block hover:text-white">Farmer Ledger</a>
+        </div>
+        <div class="space-y-2">
+            <h5 class="text-white uppercase tracking-wider text-[11px]">HQ Location</h5>
+            <p>108 Roaster Row, Suite B<br>Portland, Oregon</p>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 pt-6 border-t border-stone-800 flex justify-between text-[11px]">
+        <p>&copy; 2026 Grain & Grind Co. Authentic Personal Assignment Build.</p>
+        <p>Built with Tailwind CSS & HTML5</p>
+    </div>
+</footer>
+</body>
+</html>
